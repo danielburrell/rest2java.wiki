@@ -6,6 +6,7 @@ Tooling depends on your role; either as a developer, a deployer, or both.
 - Java 7+
 - Github (Development)
 - Eclipse Java EE - Luna (Development)
+
 ###Deployment
 - Git Shell (Deployment)
 - Maven 3.2.5 (Deployment)

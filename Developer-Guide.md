@@ -4,14 +4,14 @@ This document serves as a brief guide to developers or maintainers looking to wo
 Tooling depends on your role; either as a developer, a deployer, or both.
 ####Development
 - Java 7+
-- Github (Development)
-- Eclipse Java EE - Luna (Development)
+- Github
+- Eclipse Java EE - Luna
 
 ####Deployment
-- Git Shell (Deployment)
-- Maven 3.2.5 (Deployment)
-- Kleopatra (Deployment)
-- gpg (Deployment)
+- Git Shell
+- Maven 3.2.5
+- Kleopatra
+- gpg
 
 ##Checkout
 In eclipse 

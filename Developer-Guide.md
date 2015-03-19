@@ -1,9 +1,14 @@
 This document serves as a brief guide to developers or maintainers looking to work with this library.
 
 ##Recommended Tooling
+Tooling depends on your role; either as a developer, a deployer, or both.
+###Development
+- Java 7+
 - Github (Development)
+- Eclipse Java EE - Luna (Development)
+###Deployment
 - Git Shell (Deployment)
-- Eclipse (Development)
+- Maven 3.2.5 (Deployment)
 - Kleopatra (Deployment)
 - gpg (Deployment)
 

@@ -2,4 +2,4 @@ Rest2Java is a Maven plugin capable of generating Java source code for a RESTful
 
 Quick start
 
-[Developer Guide|developer-guide]
+[[Developer Guide|Developer-Guide]]
